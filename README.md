@@ -1,6 +1,6 @@
-# Off Script
+# Off Script Freedom Calculator
 
-Off Script is a static Freedom Number Calculator built with plain HTML, CSS, and JavaScript.
+Off Script Freedom Calculator is a static financial independence calculator built with plain HTML, CSS, and JavaScript.
 
 It is designed to be dropped directly into a public GitHub repo and published with GitHub Pages without a build step, framework, or package manager.
 
